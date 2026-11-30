@@ -41,8 +41,8 @@ In terms of "modularity", Tails7 relies on "modes" to determine how to calculate
 
 ## Technical Specifications
 
-- The latest stable release is **R1.0.3_22.06.26a**;
-- This description was last updated on **August 28, 2026**;
+- The latest stable release is **R1.0.3_30.11.26**;
+- This description was last updated on **November 30, 2026**;
 - You can find the tech demos on [Itch.io](https://foxioo.itch.io/tails7examples)
    - *(the code is terrible, but it shows off the engine's capabilities)*
 - Do you need the documentation?
